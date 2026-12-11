@@ -34,7 +34,7 @@
   body{
     min-height:100dvh;
     background:
-      radial-gradient(120% 60% at 50% -10%, rgba(124,58,237,.34) 0%, rgba(124,58,237,0) 60%),
+      radial-gradient(120% 60% at 50% -10%, rgba(124,58,237,.42) 0%, rgba(124,58,237,0) 62%),
       radial-gradient(90% 50% at 100% 100%, rgba(88,28,135,.28) 0%, rgba(88,28,135,0) 70%),
       var(--ink);
     color:var(--text);
@@ -52,26 +52,26 @@
   .wrap{
     position:relative;
     width:100%;max-width:440px;margin:0 auto;
-    padding:calc(28px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom));
+    padding:calc(22px + env(safe-area-inset-top)) 20px calc(18px + env(safe-area-inset-bottom));
   }
   header{text-align:center}
   .logo-card{
-    display:block;width:100%;max-width:320px;margin:0 auto;
+    display:block;width:100%;max-width:272px;margin:0 auto;
     border-radius:22px;overflow:hidden;
     background:var(--cream);
     box-shadow:0 18px 40px -18px rgba(0,0,0,.9), 0 0 0 1px rgba(239,227,207,.16);
   }
   .logo-card img{display:block;width:100%;height:auto}
   h1{
-    margin:18px 0 2px;font-size:1.6rem;font-weight:800;letter-spacing:.2px;
+    margin:14px 0 2px;font-size:1.5rem;font-weight:800;letter-spacing:.2px;
   }
   .en{
     margin:0;font-size:.72rem;font-weight:600;letter-spacing:.42em;
     color:var(--purple-soft);text-transform:uppercase;direction:ltr;
   }
-  .tag{margin:10px 0 0;color:var(--muted);font-size:.95rem;font-weight:600}
+  .tag{margin:8px 0 0;color:var(--muted);font-size:.92rem;font-weight:600}
   .chips{
-    list-style:none;margin:16px 0 0;padding:0;
+    list-style:none;margin:12px 0 0;padding:0;
     display:flex;flex-wrap:wrap;gap:8px;justify-content:center;
   }
   .chips li{
@@ -80,10 +80,10 @@
     border:1px solid rgba(239,227,207,.14);
     padding:6px 12px;border-radius:999px;white-space:nowrap;
   }
-  .links{margin:24px 0 0;display:grid;gap:12px}
+  .links{margin:18px 0 0;display:grid;gap:10px}
   .btn{
     display:flex;align-items:center;gap:14px;
-    min-height:74px;padding:12px 16px;
+    min-height:68px;padding:10px 14px;
     border-radius:20px;text-decoration:none;color:var(--text);
     background:var(--card);
     border:1px solid var(--line);
@@ -95,7 +95,7 @@
   .btn:active{transform:scale(.985)}
   .btn:focus-visible{outline:2px solid var(--purple-soft);outline-offset:3px}
   .btn .ico{
-    flex:0 0 auto;width:46px;height:46px;border-radius:14px;
+    flex:0 0 auto;width:44px;height:44px;border-radius:14px;
     display:grid;place-items:center;
     background:rgba(168,85,247,.14);color:var(--cream);
     border:1px solid rgba(168,85,247,.22);
@@ -107,8 +107,6 @@
     font-style:normal;font-size:.78rem;font-weight:600;color:var(--muted);
     overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
   }
-  .btn .arrow{flex:0 0 auto;color:rgba(246,242,236,.35)}
-  .btn .arrow svg{width:18px;height:18px;display:block;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
   .btn.primary{
     background:linear-gradient(135deg,#8b5cf6 0%, #6d28d9 55%, #4c1d95 100%);
     border-color:rgba(168,85,247,.55);
@@ -116,9 +114,8 @@
   }
   .btn.primary .ico{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.28);color:#fff}
   .btn.primary .txt em{color:rgba(255,255,255,.82)}
-  .btn.primary .arrow{color:rgba(255,255,255,.7)}
   footer{
-    margin-top:28px;text-align:center;font-size:.75rem;color:#8d8598;line-height:1.9;
+    margin-top:18px;text-align:center;font-size:.72rem;color:#8d8598;line-height:1.85;
   }
   footer .dot{color:var(--purple-soft);margin:0 6px}
   @media (prefers-reduced-motion:reduce){
@@ -152,7 +149,6 @@
           <strong>واتساب</strong>
           <em>اطلب وكلمنا على واتساب</em>
         </span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
       </a>
 
       <a class="btn" href="https://www.tiktok.com/@shot.cafe1">
@@ -163,7 +159,6 @@
           <strong>تيك توك</strong>
           <em dir="ltr">@shot.cafe1</em>
         </span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
       </a>
 
       <a class="btn" href="https://www.facebook.com/1417253144810720">
@@ -174,7 +169,6 @@
           <strong>فيسبوك</strong>
           <em>Shot Cafe</em>
         </span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
       </a>
 
       <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=SHOT+CAFE&amp;query_place_id=ChIJcci_roXb9xQRQOH-2FI3JNM">
@@ -185,7 +179,6 @@
           <strong>الموقع على الخريطة</strong>
           <em>طوخ طنبشا · قدام الجامعة</em>
         </span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
       </a>
     </nav>
 
