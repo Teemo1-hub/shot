@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>شوت كافيه · Shot Cafe</title>
+<meta name="description" content="شوت كافيه — قهوة وبيكري قدام جامعة المنوفية الأهلية. واتساب، تيك توك، فيسبوك، والموقع على الخريطة.">
+<meta name="theme-color" content="#0a0a0c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="شوت كافيه · Shot Cafe">
+<meta property="og:description" content="قهوة وبيكري قدام جامعة المنوفية الأهلية.">
+<meta property="og:image" content="logo_card.png">
+<link rel="icon" href="logo_avatar.png">
+<link rel="apple-touch-icon" href="logo_avatar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0a0a0c;
+    --ink-2:#121016;
+    --purple:#7c3aed;
+    --purple-deep:#4c1d95;
+    --purple-soft:#a855f7;
+    --cream:#efe3cf;
+    --cream-dim:#cdbfa6;
+    --line:rgba(168,85,247,.26);
+    --card:rgba(255,255,255,.045);
+    --text:#f6f2ec;
+    --muted:#b6aec2;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    min-height:100dvh;
+    background:
+      radial-gradient(120% 60% at 50% -10%, rgba(124,58,237,.34) 0%, rgba(124,58,237,0) 60%),
+      radial-gradient(90% 50% at 100% 100%, rgba(88,28,135,.28) 0%, rgba(88,28,135,0) 70%),
+      var(--ink);
+    color:var(--text);
+    font-family:"Cairo","Tajawal","Noto Kufi Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;
+    background-image:radial-gradient(rgba(255,255,255,.055) 1px, transparent 1px);
+    background-size:22px 22px;
+    mask-image:linear-gradient(#000 0%, transparent 55%);
+    -webkit-mask-image:linear-gradient(#000 0%, transparent 55%);
+  }
+  .wrap{
+    position:relative;
+    width:100%;max-width:440px;margin:0 auto;
+    padding:calc(28px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom));
+  }
+  header{text-align:center}
+  .logo-card{
+    display:block;width:100%;max-width:320px;margin:0 auto;
+    border-radius:22px;overflow:hidden;
+    background:var(--cream);
+    box-shadow:0 18px 40px -18px rgba(0,0,0,.9), 0 0 0 1px rgba(239,227,207,.16);
+  }
+  .logo-card img{display:block;width:100%;height:auto}
+  h1{
+    margin:18px 0 2px;font-size:1.6rem;font-weight:800;letter-spacing:.2px;
+  }
+  .en{
+    margin:0;font-size:.72rem;font-weight:600;letter-spacing:.42em;
+    color:var(--purple-soft);text-transform:uppercase;direction:ltr;
+  }
+  .tag{margin:10px 0 0;color:var(--muted);font-size:.95rem;font-weight:600}
+  .chips{
+    list-style:none;margin:16px 0 0;padding:0;
+    display:flex;flex-wrap:wrap;gap:8px;justify-content:center;
+  }
+  .chips li{
+    font-size:.8rem;font-weight:600;color:var(--cream);
+    background:rgba(239,227,207,.07);
+    border:1px solid rgba(239,227,207,.14);
+    padding:6px 12px;border-radius:999px;white-space:nowrap;
+  }
+  .links{margin:24px 0 0;display:grid;gap:12px}
+  .btn{
+    display:flex;align-items:center;gap:14px;
+    min-height:74px;padding:12px 16px;
+    border-radius:20px;text-decoration:none;color:var(--text);
+    background:var(--card);
+    border:1px solid var(--line);
+    box-shadow:0 10px 26px -20px rgba(124,58,237,.9);
+    transition:transform .16s ease, background .16s ease, border-color .16s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .btn:hover{background:rgba(168,85,247,.1);border-color:rgba(168,85,247,.45)}
+  .btn:active{transform:scale(.985)}
+  .btn:focus-visible{outline:2px solid var(--purple-soft);outline-offset:3px}
+  .btn .ico{
+    flex:0 0 auto;width:46px;height:46px;border-radius:14px;
+    display:grid;place-items:center;
+    background:rgba(168,85,247,.14);color:var(--cream);
+    border:1px solid rgba(168,85,247,.22);
+  }
+  .btn .ico svg{width:23px;height:23px;display:block;fill:currentColor}
+  .btn .txt{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:1px}
+  .btn .txt strong{font-size:1.02rem;font-weight:800;line-height:1.35}
+  .btn .txt em{
+    font-style:normal;font-size:.78rem;font-weight:600;color:var(--muted);
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  }
+  .btn .arrow{flex:0 0 auto;color:rgba(246,242,236,.35)}
+  .btn .arrow svg{width:18px;height:18px;display:block;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+  .btn.primary{
+    background:linear-gradient(135deg,#8b5cf6 0%, #6d28d9 55%, #4c1d95 100%);
+    border-color:rgba(168,85,247,.55);
+    box-shadow:0 18px 34px -18px rgba(124,58,237,.95);
+  }
+  .btn.primary .ico{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.28);color:#fff}
+  .btn.primary .txt em{color:rgba(255,255,255,.82)}
+  .btn.primary .arrow{color:rgba(255,255,255,.7)}
+  footer{
+    margin-top:28px;text-align:center;font-size:.75rem;color:#8d8598;line-height:1.9;
+  }
+  footer .dot{color:var(--purple-soft);margin:0 6px}
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important}
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <picture class="logo-card">
+        <source srcset="logo_card.webp" type="image/webp">
+        <img src="logo_card.png" alt="شوت كافيه" width="720" height="417">
+      </picture>
+      <h1>شوت كافيه</h1>
+      <p class="en">Shot Cafe</p>
+      <p class="tag">قهوة · بيكري · مور</p>
+      <ul class="chips">
+        <li>قدام جامعة المنوفية الأهلية</li>
+        <li>٩ص – ٥م</li>
+        <li>الجمعة إجازة</li>
+      </ul>
+    </header>
+
+    <nav class="links" aria-label="لينكات شوت كافيه">
+      <a class="btn primary" href="https://wa.me/201018587752">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413"/></svg>
+        </span>
+        <span class="txt">
+          <strong>واتساب</strong>
+          <em>اطلب وكلمنا على واتساب</em>
+        </span>
+        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+      </a>
+
+      <a class="btn" href="https://www.tiktok.com/@shot.cafe1">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07"/></svg>
+        </span>
+        <span class="txt">
+          <strong>تيك توك</strong>
+          <em dir="ltr">@shot.cafe1</em>
+        </span>
+        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+      </a>
+
+      <a class="btn" href="https://www.facebook.com/1417253144810720">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073"/></svg>
+        </span>
+        <span class="txt">
+          <strong>فيسبوك</strong>
+          <em>Shot Cafe</em>
+        </span>
+        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+      </a>
+
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=SHOT+CAFE&amp;query_place_id=ChIJcci_roXb9xQRQOH-2FI3JNM">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 0C7.6 0 4 3.6 4 8c0 5.4 8 16 8 16s8-10.6 8-16c0-4.4-3.6-8-8-8m0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/></svg>
+        </span>
+        <span class="txt">
+          <strong>الموقع على الخريطة</strong>
+          <em>طوخ طنبشا · قدام الجامعة</em>
+        </span>
+        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+      </a>
+    </nav>
+
+    <footer>
+      شوت كافيه <span class="dot">·</span> طوخ طنبشا، المنوفية
+      <br>
+      <span dir="ltr">Shot Cafe · EST. 2026</span>
+    </footer>
+  </main>
+</body>
+</html>
